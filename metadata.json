@@ -1,0 +1,6 @@
+{
+  "name": "JPK ලොතරැයි",
+  "description": "Sri Lankan Lottery Results Viewer by JPK Elpitiya. Modern Liquid design, lottery categories, ticket search, and lucky generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

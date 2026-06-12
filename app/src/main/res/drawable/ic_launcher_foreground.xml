@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Glow -->
+    <path
+        android:pathData="M54,16 C33.01,16 16,33.01 16,54 C16,74.99 33.01,92 54,92 C74.99,92 92,74.99 92,54 C92,33.01 74.99,16 54,16 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="16"
+                android:startY="16"
+                android:endX="92"
+                android:endY="92"
+                android:type="linear">
+                <item android:offset="0" android:color="#2000F0FF" />
+                <item android:offset="0.5" android:color="#407000FF" />
+                <item android:offset="1" android:color="#20FF007F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing liquid core -->
+    <path
+        android:pathData="M54,24 C37.43,24 24,37.43 24,54 C24,70.57 37.43,84 54,84 C70.57,84 84,70.57 84,54 C84,37.43 70.57,24 54,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="24"
+                android:endX="84"
+                android:endY="84"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF00F0FF" />
+                <item android:offset="1" android:color="#FFFF007F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner overlay for fluid level -->
+    <path
+        android:pathData="M54,28 C39.64,28 28,39.64 28,54 C28,68.36 39.64,80 54,80 C68.36,80 80,68.36 80,54 C80,39.64 68.36,28 54,28 Z"
+        android:fillColor="#1c2541" />
+
+    <!-- Wave fluid inside the sphere -->
+    <path
+        android:pathData="M28.5,54 C28.5,54 41,45 54,54 C67,63 79.5,54 79.5,54 C79.5,54 79.5,74.5 54,79.5 C28.5,74.5 28.5,54 28.5,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="54"
+                android:endX="80"
+                android:endY="80"
+                android:type="linear">
+                <item android:offset="0" android:color="#8000F0FF" />
+                <item android:offset="1" android:color="#FF007FFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Star decoration -->
+    <path
+        android:pathData="M54,34 L56.5,39 L61.5,41.5 L56.5,44 L54,49 L51.5,44 L46.5,41.5 L51.5,39 Z"
+        android:fillColor="#FFFFD700" />
+        
+    <!-- Ticket number layout -->
+    <path
+        android:pathData="M42,62 H66 V66 H42 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>
